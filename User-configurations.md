@@ -82,4 +82,4 @@ random =
   foo   : "bar"
   bar   : "beer"
 ```
-Change `Padding for ':'` to `right`, `Right space for ':'` to `true` and `Left space for ':'` to `true`
+Change `Padding for ':'` to `left`, `Right space for ':'` to `true` and `Left space for ':'` to `true`
