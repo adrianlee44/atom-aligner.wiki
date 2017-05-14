@@ -1,4 +1,4 @@
-Aligner takes advantage of Atom's services. For more details about, check [Atom documentation](https://atom.io/docs/v0.186.0/creating-a-package#interacting-with-other-packages-via-services).
+Aligner takes advantage of Atom's services. For more details, see [Atom documentation](http://flight-manual.atom.io/behind-atom/sections/interacting-with-other-packages-via-services/).
 
 ## package.json
 Add `providedServices` property
